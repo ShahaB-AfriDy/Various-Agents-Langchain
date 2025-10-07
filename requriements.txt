@@ -1,0 +1,62 @@
+# =============================
+# 🧠 Core AI Agent Dependencies
+# =============================
+
+langchain                 # Core LangChain framework for building AI agents
+langgraph                 # Graph-based agent workflows for LangChain
+langchain-openai          # OpenAI API wrapper for LangChain integration
+langchain-community       # Community integrations and tools
+langchain-core            # Base utilities and abstractions for LangChain
+
+# =============================
+# ⚙️  Environment & Configuration
+# =============================
+
+python-dotenv             # Load environment variables from .env files
+pydantic                  # Data validation and model definitions
+
+# =============================
+# 🧩  Model & API Support
+# =============================
+
+openai                    # OpenAI / GPT model access
+anthropic                 # Claude model integration (if used)
+google-generativeai       # Gemini model integration
+tiktoken                  # Tokenizer for LLM token counting
+requests                  # API calls and HTTP utilities
+
+# =============================
+# 🧮  Data Handling & Utilities
+# =============================
+
+numpy                     # Numerical computations
+pandas                    # Data handling and tabular processing
+faiss-cpu                 # Vector search index for embeddings
+chromadb                  # Vector database for document storage
+docx2txt                  # Extract text from .docx files
+pypdf                     # PDF reading for document agents
+
+# =============================
+# 💬  Speech, Vision & I/O (optional)
+# =============================
+
+opencv-python             # Image and video processing
+SpeechRecognition          # For speech input
+gTTS                       # For text-to-speech generation
+playsound                  # Audio playback
+
+# =============================
+# 🚀  Deployment & API Frameworks
+# =============================
+
+fastapi                   # Web API for agent backend
+uvicorn                   # FastAPI server runner
+streamlit                 # Web UI for interactive agent demos
+
+# =============================
+# 🧰  Utilities & Development
+# =============================
+
+rich                      # Rich terminal output and logging
+tqdm                      # Progress bars for tasks
+colorama                  # Colored console text
